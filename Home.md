@@ -36,3 +36,5 @@ copy config/cloudflared/config.yml into ~/.cloudflared/ directory
 sudo cloudflared --config ~/.cloudflared/config.yml service install
 sudo systemctl start cloudflared
 ```
+## Wetty
+`yarn global add wetty`
